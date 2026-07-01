@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "civicconnect-4d54c",
+  "private_key_id": "ab07838b9d6c759e8b30e5775a6536dd8abe979d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC73gVMaGl5dm1r\nvcreGL2AcRm8MSk7XTqRLysCVMBjHE1SgpcfCIPs/vHh6GKVUbScoPuTMezsxl9e\noPDpK3pSoJVhgzrzRc/PE7z8awj4ZZmV14o4xmdq6DMtAEjKS+VCBNC4S/BkuFbi\nGlVpBHy56pmrvxwxRYeQHsu/W3BnfIqyE7UQVYefD8biC7PJ41Q3yV0d7rPeABP1\nYyxPZ2RwXaUnDQGZ8fJ778sYIZh5N9TElhfzYE4bmW6pid3ZOZGRXT6cjoWClBSH\nJbau30QEGom1KxRaElNin5hCkzPsigWoUmka9c1b2KQ233aCyV3AbFehwex93I8X\noMWAZGkZAgMBAAECggEAH4ShGO+Penw+4UuHJHm8GTdgXO1WgIokkET8jziOylHu\nOwCDwAYatAEVrZPiLjD1/y0W59wBZrvlNigEIupTbFdamHB+zF+S/KfQFf0TFTFe\ncgAmRV4r7YilRVB95cqT3N6X8cNzwkIW+Xn3iFXjYwGT5Hd8kFuc4bX48tKxafr2\nM+LBrqPl3MoBO+IP9AULdJ1GHTa1B4oIeNb3zWuRJ6v7Zoye0arZJ0Vi2Dhmtwq4\nCVXM3y03vppgpQL5O/JeBMw1Prm4bmfzCGo/eDUI3FrWLgRuDxC9a8zVx+iHlqaG\npvGtAdppAy/WmmSFkJk3LT5vZCALRmCGC/dH8oArLQKBgQDsP1gKdR7CoKXBhFDM\n6p+I1A+RWmTGSkPz/Fjn11jiBNxsilzuzs35H88AFkmTZrQDL6ImggFZjDXKezEF\nO8w58kU5d4I5dgExB3BTXusMd1IjKXLT2menoWx5aNRi5d5XMhotSUPCX0h60FJJ\nc3rbn8k4tDz3rK08jaKSIlo8awKBgQDLkyT2r9pMvifBkVegKKdjsZFzycJ0SeD1\ndd/+SLaOFE46oBYveMuSTh9M2BdUIdNCb06+REThPTg2UkJBcDJpu2arjVW0qHhP\n67aZ8pl1AkEQxgHHZALDfbf8Hir0txXqi4ofSOV0oeDL9ZPz050GXbHv/7d+vNcF\nsVWJ0seRiwKBgQDpzL56ivIINygTXbkBMujzZrqJZOX6fyDE42Ww+6OQ+rKSEFRs\nWenptBsNwQDLiYZ46LkWVu6zCllpq4UV4tn4NtVfS/BqoWgId44oU/VV/vggqDJl\niu2uLcjGVoJp5Yemz4SscKdIQzfdozDsVAawN2/SWD1F93PyS1EqQij/RQKBgQC5\notqIIV/dr2EtgE35fFj37gqHHaq2xE/hRbYWeVQPR7D2gNj6PRrVtWuRdVQAoj+1\nSy7xDewJwPurfWNxrNAr3noHYgCPlzjvGDERPUp2irGujAE/Q5HJlrDZtODS+sl/\ncfNoB99FdgA5vR1HsOZ10abbBcLcTXN+e3FXFuBpdQKBgH0TKrO8/oDlpOn6XVW1\n8QL/tbOtnyf8wj0nyuB/9wuOGWZ1vWofE8xVLtEjAJWaQQOf4X3IimQtc7UsTGlc\ndjusDSPEbWPKux4NCvqifcYVLylBdSrOW3op5/4/5Rdyppm7+g4Rb2YosUIZo8rJ\nab32TU1H8oha1UF7l1Bi7Ayu\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@civicconnect-4d54c.iam.gserviceaccount.com",
+  "client_id": "106207789670618157887",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40civicconnect-4d54c.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Professional Worker Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f5f7fb;
+}
+
+.navbar{
+    background:white;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold text-primary" href="/dashboard">
+
+CivicConnect
+
+</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/profile">Profile</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-danger" href="/logout">Logout</a>
+</li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<h2 class="mb-4">
+
+👷 Pending Complaints
+
+</h2>
+
+<div class="row">
+
+{% if pending %}
+
+{% for complaint in pending %}
+
+<div class="col-lg-6 mb-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h4>{{ complaint.title }}</h4>
+
+<p class="text-muted">
+
+{{ complaint.description }}
+
+</p>
+
+<hr>
+
+<p><b>📍 Location:</b> {{ complaint.location }}</p>
+
+<p><b>🏷 Category:</b> {{ complaint.category }}</p>
+
+<p><b>👤 Citizen:</b> {{ complaint.citizen_name }}</p>
+
+<p><b>📧 Email:</b> {{ complaint.citizen_email }}</p>
+
+<p>
+
+Priority :
+
+{% if complaint.priority=="High" %}
+
+<span class="badge bg-danger">High</span>
+
+{% elif complaint.priority=="Medium" %}
+
+<span class="badge bg-warning text-dark">Medium</span>
+
+{% else %}
+
+<span class="badge bg-success">Low</span>
+
+{% endif %}
+
+</p>
+
+<p>
+
+Status :
+
+<span class="badge bg-primary">
+
+{{ complaint.status }}
+
+</span>
+
+</p>
+<div class="mt-3">
+
+<a href="/accept/{{ complaint.id }}"
+class="btn btn-success">
+
+Accept Complaint
+
+</a>
+
+<a href="/viewcomplaint/{{ complaint.id }}"
+class="btn btn-outline-primary">
+
+View Details
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+{% else %}
+
+<div class="col-12">
+
+<div class="alert alert-info">
+
+No Pending Complaints Available.
+
+</div>
+
+</div>
+
+{% endif %}
+
+</div>
+
+<hr class="my-5">
+
+<h2 class="mb-4">
+
+🛠 My Accepted Complaints
+
+</h2>
+
+<div class="row">
+
+{% if accepted %}
+
+{% for complaint in accepted %}
+
+<div class="col-lg-6 mb-4">
+
+<div class="card">
+
+<div class="card-body">
+
+<h4>{{ complaint.title }}</h4>
+
+<p>{{ complaint.description }}</p>
+
+<p><b>📍 Location:</b> {{ complaint.location }}</p>
+
+<p>
+
+Status :
+
+<span class="badge bg-success">
+
+{{ complaint.status }}
+
+</span>
+
+</p>
+
+<p>
+
+Accepted By :
+
+{{ complaint.accepted_by }}
+
+</p>
+
+<div class="mt-3">
+
+<a href="/viewcomplaint/{{ complaint.id }}"
+class="btn btn-primary">
+
+View
+
+</a>
+
+<a href="/resolve/{{ complaint.id }}"
+class="btn btn-success">
+
+Resolve
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endfor %}
+{% else %}
+
+<div class="col-12">
+
+<div class="alert alert-warning">
+
+You haven't accepted any complaints yet.
+
+</div>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

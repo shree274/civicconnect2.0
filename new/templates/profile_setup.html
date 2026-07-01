@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Complete Your Profile</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f4f7fc;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.profile-box{
+    max-width:700px;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.profile-photo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #0d6efd;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="profile-box">
+
+<div class="text-center mb-4">
+
+<img
+id="photo"
+src="https://via.placeholder.com/120"
+class="profile-photo">
+
+<h2 class="mt-3">
+Complete Your Profile
+</h2>
+
+<p class="text-muted">
+Complete your information to continue using CivicConnect.
+</p>
+
+</div>
+
+<form action="/saveprofile" method="POST">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label>Full Name</label>
+
+<input
+type="text"
+name="name"
+id="name"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Email</label>
+
+<input
+type="email"
+name="email"
+id="email"
+class="form-control"
+readonly>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Phone Number</label>
+
+<input
+type="text"
+name="phone"
+class="form-control">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>District</label>
+
+<input
+type="text"
+name="district"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>City</label>
+
+<input
+type="text"
+name="city"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Pincode</label>
+
+<input
+type="text"
+name="pincode"
+class="form-control">
+
+</div>
+
+<div class="col-12 mb-3">
+
+<label>Address</label>
+
+<textarea
+name="address"
+class="form-control"
+rows="3"></textarea>
+
+</div>
+
+</div>
+
+<button
+class="btn btn-primary w-100">
+
+Save Profile
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

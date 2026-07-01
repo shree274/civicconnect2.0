@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Citizen Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f5f7fb;
+}
+
+.navbar{
+    background:white;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.icon{
+    font-size:45px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg shadow-sm">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold text-primary" href="/dashboard">
+CivicConnect
+</a>
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="/profile">
+👤 {{ user.name }}
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-danger" href="/logout">
+Logout
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</nav>
+
+<div class="container mt-5">
+
+<div class="text-center mb-5">
+
+<h2>
+
+Welcome,
+<span class="text-primary">
+
+{{ user.name }}
+
+</span>
+
+👋
+
+</h2>
+
+<p class="text-muted">
+
+AI Powered Civic Complaint Management System
+
+</p>
+
+</div>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+📝
+
+</div>
+
+<h4 class="mt-3">
+
+New Complaint
+
+</h4>
+
+<p>
+
+Report a civic issue.
+
+</p>
+
+<a href="/newcomplaint" class="btn btn-primary">
+
+Open
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+📋
+
+</div>
+
+<h4 class="mt-3">
+
+My Complaints
+
+</h4>
+
+<p>
+
+View submitted complaints.
+
+</p>
+
+<a href="/mycomplaints" class="btn btn-success">
+
+Open
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+📍
+
+</div>
+
+<h4 class="mt-3">
+
+Track Complaint
+
+</h4>
+
+<p>
+
+Track complaint status.
+
+</p>
+
+<a href="/track" class="btn btn-warning">
+
+Track
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+🤝
+
+</div>
+
+<h4 class="mt-3">
+
+Become a Volunteer
+
+</h4>
+
+<p>
+
+Apply as a Social Worker.
+
+</p>
+
+<a href="/volunteer" class="btn btn-info">
+
+Apply
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+🏆
+
+</div>
+
+<h4 class="mt-3">
+
+Leaderboard
+
+</h4>
+
+<p>
+
+Top contributors.
+
+</p>
+
+<a href="/leaderboard" class="btn btn-secondary">
+
+View
+
+</a>
+
+</div>
+
+</div>
+
+<div class="col-md-4 mb-4">
+
+<div class="card p-4 text-center">
+
+<div class="icon">
+
+👥
+
+</div>
+
+<h4 class="mt-3">
+
+Community
+
+</h4>
+
+<p>
+
+Join community discussions.
+
+</p>
+
+<a href="/community" class="btn btn-dark">
+
+Open
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
